@@ -1,0 +1,1 @@
+The geosocial task force uses the wiki for assembling meeting agendas.
